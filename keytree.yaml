@@ -5,8 +5,6 @@ version: 1
 users:
   ragib:
     github: ragibkl
-  anas:
-    github: anasazmi571
   # Scheduled read-only checks from ragibkl/infra (jobs/). The private key
   # lives only in that repo's encrypted secrets; remove this to revoke it.
   infra-jobs:
@@ -31,10 +29,6 @@ servers:
     # keytree adds the admins' current GitHub keys alongside them.
     ragib:
       groups: [admins]
-  "vmbr2-*":
-    root:
-      groups: [admins, automation]
-      users: [anas]
 
   # Bancuh DNS servers (sg/jp/fr/us-dnsN.bancuh.com). Their hostnames vary
   # by provider, so they're installed with --name sg-dns1 etc.
